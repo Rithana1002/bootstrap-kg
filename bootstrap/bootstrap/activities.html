@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activities | Little Stars Kindergarten</title>
+    <link rel="stylesheet" href="bootstrap.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg kindergarten-nav">
+    <div class="container-fluid" style="background-color: rgb(230, 122, 189);">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+            <img src="pslogo.webp" width="200" height="80" style="padding: 5px;" alt="Logo">
+            <h2>KINDER GARTEN</h2>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="index.html">🏠 Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">👨‍🏫 About</a></li>
+                <li class="nav-item"><a class="nav-link active" href="activities.html">🎨 Activities</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">📸 Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">📞 Contact</a></li>
+            </ul>
+            <form class="d-flex" role="search" onsubmit="event.preventDefault();">
+                <input class="form-control me-2" id="searchInput" type="search" placeholder="Search for More" onkeyup="filterActivities()"/>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<div class="page-hero">
+    <h1>🎨 Our Activities</h1>
+    <p>Explore all six programs designed for your child</p>
+</div>
+
+<div id="noResults" class="no-results-msg">😔 No activities found. Try a different search!</div>
+
+<div class="cards-row">
+    <div class="card card-item mb-3 activity-card" data-keywords="creative learning art paint draw craft">
+        <div class="card-body">
+            <h5 class="card-title">🎨 Creative Learning</h5>
+            <img src="card paint.webp" alt="Creative Learning">
+            <br><br>
+            <a href="creative-learning.html" class="btn btn-primary">Start Creating</a>
+        </div>
+    </div>
+    <div class="card card-item text-center mb-3 activity-card" data-keywords="smart education reading writing numbers science">
+        <div class="card-body">
+            <h5 class="card-title">📚 Smart Education</h5>
+            <img src="cardedu.png" alt="Smart Education">
+            <br><br>
+            <a href="smart-education.html" class="btn btn-primary">Discover Knowledge</a>
+        </div>
+    </div>
+    <div class="card card-item mb-3 activity-card" data-keywords="fun activities games play music dance">
+        <div class="card-body">
+            <h5 class="card-title">🧩 Fun Activities</h5>
+            <img src="cardfun.png" alt="Fun Activities">
+            <br><br>
+            <a href="fun-activities.html" class="btn btn-primary">Join the Fun</a>
+        </div>
+    </div>
+</div>
+
+<div class="cards-row">
+    <div class="card card-item mb-3 activity-card" data-keywords="friendship skills social sharing caring together">
+        <div class="card-body">
+            <h5 class="card-title">🤝 Friendship Skills</h5>
+            <img src="cardfrnd.jpg" alt="Friendship Skills">
+            <br><br>
+            <a href="friendship-skills.html" class="btn btn-primary">Learn Together</a>
+        </div>
+    </div>
+    <div class="card card-item text-center mb-3 activity-card" data-keywords="physical development sports exercise yoga outdoor">
+        <div class="card-body">
+            <h5 class="card-title">🏃 Physical Development</h5>
+            <img src="cardphy.avif" alt="Physical Development">
+            <br><br>
+            <a href="physical-development.html" class="btn btn-primary">Get Active</a>
+        </div>
+    </div>
+    <div class="card card-item mb-3 activity-card" data-keywords="personal growth confidence independence self esteem">
+        <div class="card-body">
+            <h5 class="card-title">🌱 Personal Growth</h5>
+            <img src="cardgrow.webp" alt="Personal Growth">
+            <br><br>
+            <a href="personal-growth.html" class="btn btn-primary">Learn & Grow</a>
+        </div>
+    </div>
+</div>
+
+<div class="text-center mb-4">
+    <a href="index.html" class="btn btn-primary">← Back to Home</a>
+</div>
+
+<footer class="kindergarten-footer text-white">
+    <div class="container py-3 text-center"><p class="mb-0">© 2026 Little Stars Kindergarten 🌟</p></div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script>
+function filterActivities() {
+    var input = document.getElementById('searchInput').value.toLowerCase();
+    var cards = document.querySelectorAll('.activity-card');
+    var visible = 0;
+    for (var i = 0; i < cards.length; i++) {
+        var title = cards[i].querySelector('.card-title').innerText.toLowerCase();
+        var keywords = (cards[i].getAttribute('data-keywords') || '').toLowerCase();
+        if (title.includes(input) || keywords.includes(input)) {
+            cards[i].style.display = '';
+            visible++;
+        } else {
+            cards[i].style.display = 'none';
+        }
+    }
+    document.getElementById('noResults').classList.toggle('show', visible === 0 && input.length > 0);
+}
+</script>
+</body>
+</html>

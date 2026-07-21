@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Little Stars Kindergarten</title>
+    <link rel="stylesheet" href="bootstrap.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg kindergarten-nav">
+    <div class="container-fluid" style="background-color: rgb(230, 122, 189);">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+            <img src="pslogo.webp" width="200" height="80" style="padding: 5px;" alt="Logo">
+            <h2>KINDER GARTEN</h2>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="index.html">🏠 Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">👨‍🏫 About</a></li>
+                <li class="nav-item"><a class="nav-link" href="activities.html">🎨 Activities</a></li>
+                <li class="nav-item"><a class="nav-link active" href="gallery.html">📸 Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">📞 Contact</a></li>
+            </ul>
+            <form class="d-flex" role="search" onsubmit="event.preventDefault();">
+                <input class="form-control me-2" id="gallerySearch" type="search" placeholder="Search gallery..." onkeyup="applyGalleryFilter()"/>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<div class="page-hero">
+    <h1>📸 Photo Gallery</h1>
+    <p>Cartoon moments of learning, laughter, and joy at our kindergarten</p>
+</div>
+
+<div class="container mb-5">
+    <div class="text-center gallery-filter mb-4">
+        <button class="btn btn-outline-primary active" onclick="filterCategory('all', this)">All</button>
+        <button class="btn btn-outline-primary" onclick="filterCategory('art', this)">🎨 Art</button>
+        <button class="btn btn-outline-primary" onclick="filterCategory('play', this)">🎉 Play</button>
+        <button class="btn btn-outline-primary" onclick="filterCategory('learn', this)">📚 Learning</button>
+        <button class="btn btn-outline-primary" onclick="filterCategory('outdoor', this)">🌳 Outdoor</button>
+    </div>
+
+    <div id="galleryNoResults" class="no-results-msg">😔 No photos found.</div>
+
+    <div class="row g-3 text-center" id="galleryGrid">
+        <div class="col-sm-6 col-md-4 gallery-item" data-category="art" data-title="art painting cartoon">
+            <img src="cartoon-art.svg" class="cartoon-img" alt="Art class">
+            <span class="badge bg-primary mt-2">🎨 Art</span>
+        </div>
+        <div class="col-sm-6 col-md-4 gallery-item" data-category="play" data-title="kids playing fun">
+            <img src="cartoon-play.svg" class="cartoon-img" alt="Play time">
+            <span class="badge bg-success mt-2">🎉 Play</span>
+        </div>
+        <div class="col-sm-6 col-md-4 gallery-item" data-category="learn" data-title="learning education books">
+            <img src="cartoon-learn.svg" class="cartoon-img" alt="Learning">
+            <span class="badge bg-info mt-2">📚 Learning</span>
+        </div>
+        <div class="col-sm-6 col-md-4 gallery-item" data-category="outdoor" data-title="outdoor sports active">
+            <img src="cartoon-sports.svg" class="cartoon-img" alt="Outdoor">
+            <span class="badge bg-warning text-dark mt-2">🌳 Outdoor</span>
+        </div>
+        <div class="col-sm-6 col-md-4 gallery-item" data-category="learn" data-title="school classroom study">
+            <img src="cartoon-school.svg" class="cartoon-img" alt="School">
+            <span class="badge bg-info mt-2">📚 School</span>
+        </div>
+        <div class="col-sm-6 col-md-4 gallery-item" data-category="art" data-title="drawing craft creative">
+            <img src="card paint.webp" class="cartoon-img" alt="Drawing">
+            <span class="badge bg-primary mt-2">🎨 Drawing</span>
+        </div>
+        <div class="col-sm-6 col-md-4 gallery-item" data-category="play" data-title="games music dance">
+            <img src="cardfun.png" class="cartoon-img" alt="Games">
+            <span class="badge bg-success mt-2">🎉 Games</span>
+        </div>
+        <div class="col-sm-6 col-md-4 gallery-item" data-category="outdoor" data-title="sports fitness activity">
+            <img src="cardphy.avif" class="cartoon-img" alt="Sports">
+            <span class="badge bg-warning text-dark mt-2">🌳 Sports</span>
+        </div>
+        <div class="col-sm-6 col-md-4 gallery-item" data-category="learn" data-title="friendship together friends">
+            <img src="cartoon-friends.svg" class="cartoon-img" alt="Friends">
+            <span class="badge bg-info mt-2">📚 Friends</span>
+        </div>
+    </div>
+
+    <div class="text-center mt-4">
+        <a href="index.html" class="btn btn-primary">← Back to Home</a>
+    </div>
+</div>
+
+<footer class="kindergarten-footer text-white">
+    <div class="container py-3 text-center"><p class="mb-0">© 2026 Little Stars Kindergarten 🌟</p></div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script>
+var currentCategory = 'all';
+
+function filterCategory(cat, btn) {
+    currentCategory = cat;
+    document.querySelectorAll('.gallery-filter .btn').forEach(function(b) { b.classList.remove('active'); });
+    btn.classList.add('active');
+    applyGalleryFilter();
+}
+
+function applyGalleryFilter() {
+    var search = document.getElementById('gallerySearch').value.toLowerCase();
+    var items = document.querySelectorAll('.gallery-item');
+    var visible = 0;
+    items.forEach(function(item) {
+        var cat = item.getAttribute('data-category');
+        var title = item.getAttribute('data-title').toLowerCase();
+        var catMatch = currentCategory === 'all' || cat === currentCategory;
+        var searchMatch = search === '' || title.includes(search) || cat.includes(search);
+        item.style.display = (catMatch && searchMatch) ? '' : 'none';
+        if (catMatch && searchMatch) visible++;
+    });
+    document.getElementById('galleryNoResults').classList.toggle('show', visible === 0);
+}
+</script>
+</body>
+</html>

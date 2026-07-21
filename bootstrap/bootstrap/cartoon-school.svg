@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#e8eaf6"/>
+  <polygon points="200,50 320,120 80,120" fill="#ef5350"/>
+  <rect x="100" y="120" width="200" height="120" fill="#ffcc80"/>
+  <rect x="170" y="170" width="60" height="70" fill="#8d6e63"/>
+  <rect x="120" y="140" width="40" height="35" fill="#81d4fa"/>
+  <rect x="240" y="140" width="40" height="35" fill="#81d4fa"/>
+  <circle cx="340" cy="80" r="25" fill="#ffd54f"/>
+  <text x="200" y="275" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="18" fill="#3949ab">Our School</text>
+</svg>

@@ -1,0 +1,201 @@
+ 
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg kindergarten-nav">
+    <div class="container-fluid" style="background-color: rgb(230, 122, 189);">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+            <img src="pslogo.webp" width="200" height="80" style="padding: 5px;" alt="Logo">
+            <h2>KINDER GARTEN</h2>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link active" href="index.html">🏠 Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">👨‍🏫 About</a></li>
+                <li class="nav-item"><a class="nav-link" href="activities.html">🎨 Activities</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">📸 Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">📞 Contact</a></li>
+            </ul>
+            <form class="d-flex" role="search" onsubmit="event.preventDefault();">
+                <input class="form-control me-2" id="searchInput" type="search" placeholder="Search for More" aria-label="Search" onkeyup="filterCards()"/>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<marquee behavior="scroll" direction="left" scrollamount="10" class="marquee-bar">
+    <h3 class="mb-0">Welcome to our Play School! Where every day is an adventure in learning and fun! 🌟</h3>
+</marquee>
+
+<!-- Carousel -->
+<div class="slide">
+    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="ps1.avif" height="550" class="d-block w-100" alt="Play school image 1">
+            </div>
+            <div class="carousel-item">
+                <img src="ps2.jpg" height="550" class="d-block w-100" alt="Play school image 2">
+            </div>
+            <div class="carousel-item">
+                <img src="ps3.jpg" height="550" class="d-block w-100" alt="Play school image 3">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</div>
+<br>
+
+<!-- Welcome Card -->
+<div class="card welcome-card">
+    <div class="card-body">
+        <h2>🌈 Welcome to Our Kindergarten! ✨</h2>
+        <p>
+            At our kindergarten, we create a <b>safe 🏡, joyful 😊, and nurturing ❤️</b>
+            environment where young children can <b>learn 📚, grow 🌱, and explore 🔍</b>.
+            Through engaging activities 🎨, creative play 🧩, and interactive learning
+            experiences 📝, we help every child develop <b>confidence 💪, curiosity 🤔,
+            and essential life skills 🌟</b>.
+            <br><br>
+            Our dedicated teachers 👩‍🏫👨‍🏫 focus on fostering
+            <b>social 🤝, emotional ❤️, cognitive 🧠, and physical 🏃‍♂️ development</b>,
+            ensuring that each child receives the care and attention they need.
+            <br><br>
+            We believe that learning should be <b>fun 🎉, inspiring ✨, and meaningful 💡</b>,
+            laying a strong foundation 🏗️ for a lifetime of
+            <b>success 🏆 and happiness 😊</b>.
+            <br><br>
+            Join us on this exciting journey of
+            <b>discovery 🚀, friendship 🤗, and growth 🌻</b>!
+            🌟🎈📖
+        </p>
+    </div>
+</div>
+<br>
+
+<!-- Banner -->
+<div class="banner-section">
+    <img class="banimg" src="ps5.png" alt="Banner Image">
+    <img class="banimg" src="ps4.avif" alt="Banner Image">
+    <img class="banimg" src="ps6.jpg" alt="Banner Image">
+</div>
+
+<!-- Cards Row 1 -->
+<div id="noResults" class="no-results-msg">😔 No activities found. Try a different search!</div>
+
+<div class="cards-row" id="cardsRow1">
+    <div class="card card-item mb-3" data-keywords="creative learning art paint draw craft">
+        <div class="card-body">
+            <h5 class="card-title">🎨 Creative Learning</h5>
+            <img src="card paint.webp" alt="Creative Learning">
+            <br><br>
+            <a href="creative-learning.html" class="btn btn-primary">Start Creating</a>
+        </div>
+    </div>
+    <div class="card card-item text-center mb-3" data-keywords="smart education reading writing numbers science">
+        <div class="card-body">
+            <h5 class="card-title">📚 Smart Education</h5>
+            <img src="cardedu.png" alt="Smart Education">
+            <br><br>
+            <a href="smart-education.html" class="btn btn-primary">Discover Knowledge</a>
+        </div>
+    </div>
+    <div class="card card-item mb-3" data-keywords="fun activities games play music dance">
+        <div class="card-body">
+            <h5 class="card-title">🧩 Fun Activities</h5>
+            <img src="cardfun.png" alt="Fun Activities">
+            <br><br>
+            <a href="fun-activities.html" class="btn btn-primary">Join the Fun</a>
+        </div>
+    </div>
+</div>
+
+<!-- Cards Row 2 -->
+<div class="cards-row" id="cardsRow2">
+    <div class="card card-item mb-3" data-keywords="friendship skills social sharing caring together">
+        <div class="card-body">
+            <h5 class="card-title">🤝 Friendship Skills</h5>
+            <img src="cardfrnd.jpg" alt="Friendship Skills">
+            <br><br>
+            <a href="friendship-skills.html" class="btn btn-primary">Learn Together</a>
+        </div>
+    </div>
+    <div class="card card-item text-center mb-3" data-keywords="physical development sports exercise yoga outdoor">
+        <div class="card-body">
+            <h5 class="card-title">🏃 Physical Development</h5>
+            <img src="cardphy.avif" alt="Physical Development">
+            <br><br>
+            <a href="physical-development.html" class="btn btn-primary">Get Active</a>
+        </div>
+    </div>
+    <div class="card card-item mb-3" data-keywords="personal growth confidence independence self esteem">
+        <div class="card-body">
+            <h5 class="card-title">🌱 Personal Growth</h5>
+            <img src="cardgrow.webp" alt="Personal Growth">
+            <br><br>
+            <a href="personal-growth.html" class="btn btn-primary">Learn & Grow</a>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="kindergarten-footer text-white">
+    <div class="container py-4">
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <h4>🌈 Kindergarten</h4>
+                <p>Inspiring young minds through fun, creativity, and learning. We provide a safe and nurturing environment where every child shines. ✨</p>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h4>📚 Quick Links</h4>
+                <ul class="list-unstyled">
+                    <li><a href="index.html">🏠 Home</a></li>
+                    <li><a href="about.html">👨‍🏫 About Us</a></li>
+                    <li><a href="activities.html">🎨 Activities</a></li>
+                    <li><a href="gallery.html">📸 Gallery</a></li>
+                    <li><a href="contact.html">📞 Contact</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h4>📞 Contact Us</h4>
+                <p>📍 123 Happy Street, Kids Town</p>
+                <p>📧 kindergarten@gmail.com</p>
+                <p>📱 +91 98765 43210</p>
+            </div>
+        </div>
+        <hr class="bg-light">
+        <div class="text-center">
+            <p class="mb-0">© 2026 Little Stars Kindergarten 🌟 | Learning • Growing • Smiling 😊</p>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script>
+function filterCards() {
+    var input = document.getElementById('searchInput').value.toLowerCase();
+    var cards = document.querySelectorAll('.card-item');
+    var visible = 0;
+    for (var i = 0; i < cards.length; i++) {
+        var title = cards[i].querySelector('.card-title').innerText.toLowerCase();
+        var keywords = (cards[i].getAttribute('data-keywords') || '').toLowerCase();
+        if (title.includes(input) || keywords.includes(input)) {
+            cards[i].style.display = '';
+            visible++;
+        } else {
+            cards[i].style.display = 'none';
+        }
+    }
+    document.getElementById('noResults').classList.toggle('show', visible === 0 && input.length > 0);
+}
+</script>
+</body>
+</html>

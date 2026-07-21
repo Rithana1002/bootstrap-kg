@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Little Stars Kindergarten</title>
+    <link rel="stylesheet" href="bootstrap.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg kindergarten-nav">
+    <div class="container-fluid" style="background-color: rgb(230, 122, 189);">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+            <img src="pslogo.webp" width="200" height="80" style="padding: 5px;" alt="Logo">
+            <h2>KINDER GARTEN</h2>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="index.html">🏠 Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">👨‍🏫 About</a></li>
+                <li class="nav-item"><a class="nav-link" href="activities.html">🎨 Activities</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">📸 Gallery</a></li>
+                <li class="nav-item"><a class="nav-link active" href="contact.html">📞 Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="page-hero">
+    <h1>📞 Contact Us</h1>
+    <p>Reach out to schedule a visit or ask about enrollment</p>
+</div>
+
+<div class="container mb-5">
+    <div class="row g-4">
+        <div class="col-lg-5">
+            <div class="contact-info-card">
+                <h3 style="font-family:'Comic Sans MS',cursive;color:#5c3d6e;">Get in Touch 💌</h3>
+                <p><strong>📍 Address:</strong><br>123 Happy Street, Kids Town</p>
+                <p><strong>📧 Email:</strong><br>kindergarten@gmail.com</p>
+                <p><strong>📱 Phone:</strong><br>+91 98765 43210</p>
+                <p><strong>🕐 Hours:</strong><br>Mon – Fri: 8:00 AM – 4:00 PM</p>
+                <img src="cartoon-contact.svg" class="cartoon-img mt-3" alt="Cartoon contact">
+            </div>
+        </div>
+        <div class="col-lg-7">
+            <div class="card feature-card p-4">
+                <h3 style="font-family:'Comic Sans MS',cursive;color:#5c3d6e;">Send a Message ✉️</h3>
+                <form class="contact-form" onsubmit="event.preventDefault(); document.getElementById('successAlert').classList.remove('d-none');">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label">Parent Name</label>
+                            <input type="text" class="form-control" placeholder="Your name" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Child's Age</label>
+                            <select class="form-select" required>
+                                <option value="">Select age</option>
+                                <option>2 – 3 years</option>
+                                <option>3 – 4 years</option>
+                                <option>4 – 5 years</option>
+                                <option>5 – 6 years</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" placeholder="you@email.com" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Phone</label>
+                            <input type="tel" class="form-control" placeholder="+91 XXXXX XXXXX" required>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-control" rows="4" placeholder="Your message..." required></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary">Send Message 🚀</button>
+                        </div>
+                    </div>
+                </form>
+                <div id="successAlert" class="alert alert-success mt-3 d-none">✅ Thank you! We'll get back to you soon! 🌟</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center mt-4">
+        <a href="index.html" class="btn btn-primary">← Back to Home</a>
+    </div>
+</div>
+
+<footer class="kindergarten-footer text-white">
+    <div class="container py-4">
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <h4>🌈 Kindergarten</h4>
+                <p>Inspiring young minds through fun, creativity, and learning.</p>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h4>📚 Quick Links</h4>
+                <ul class="list-unstyled">
+                    <li><a href="index.html">🏠 Home</a></li>
+                    <li><a href="about.html">👨‍🏫 About Us</a></li>
+                    <li><a href="activities.html">🎨 Activities</a></li>
+                    <li><a href="gallery.html">📸 Gallery</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h4>📞 Contact</h4>
+                <p>📍 123 Happy Street, Kids Town</p>
+                <p>📧 kindergarten@gmail.com</p>
+            </div>
+        </div>
+        <hr class="bg-light">
+        <div class="text-center"><p class="mb-0">© 2026 Little Stars Kindergarten 🌟</p></div>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

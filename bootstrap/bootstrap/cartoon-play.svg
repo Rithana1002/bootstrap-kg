@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#e8f5e9"/>
+  <circle cx="140" cy="150" r="35" fill="#ffcc80"/>
+  <circle cx="260" cy="150" r="35" fill="#ffab91"/>
+  <circle cx="200" cy="120" r="35" fill="#ce93d8"/>
+  <circle cx="130" cy="143" r="4" fill="#333"/><circle cx="150" cy="143" r="4" fill="#333"/>
+  <circle cx="250" cy="143" r="4" fill="#333"/><circle cx="270" cy="143" r="4" fill="#333"/>
+  <circle cx="190" cy="113" r="4" fill="#333"/><circle cx="210" cy="113" r="4" fill="#333"/>
+  <circle cx="310" cy="200" r="20" fill="#ef5350"/>
+  <circle cx="90" cy="200" r="20" fill="#42a5f5"/>
+  <text x="200" y="270" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="18" fill="#2e7d32">Fun Play</text>
+</svg>
